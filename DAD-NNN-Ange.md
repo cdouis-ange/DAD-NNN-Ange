@@ -90,6 +90,22 @@ Dessiner avec le corps
 
 Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 
+**Lundi 30 novembre**
+Le code original à besoin d'être revu petit à petit car il il ne lis pas toutes les étapes donc, en suivant ls instructions du site ML5 et en ragardant les videos de The coding train.
+https://youtu.be/R5UZsIwPbJA?si=oUo6vZkbkC7X10Ao
+https://youtu.be/vfNHdVbE-l4?si=7VBMVuROSMgfpglF
+
+J'ai pu refaire deux codes séparés : Un pour la détection du visage, l'autre pour la détection de la main. 
+https://editor.p5js.org/cdouis/sketches/oDeSJ9qFv
+https://editor.p5js.org/cdouis/sketches/2hTcXeMUX
+
+Puis j'ai fait plusieurs types de brush différentes pour choisir une qui pourrais correspondre le mieux au projet (permet de dessiner sur un mur avec un index)
+
+https://editor.p5js.org/cdouis/sketches/-dZm-FHSj
+https://editor.p5js.org/cdouis/sketches/15cC3bq-Y
+https://editor.p5js.org/cdouis/sketches/SdPDz9uKM
+https://editor.p5js.org/cdouis/sketches/Xh79sIUIt
+
 **Vendredi 27 novembre**
 J'essaie d'améliorer le code pour que la caméra puisse détecter notre index et que l'on puisse dessiner sur un canva avec la couleur obtenue par notre expression faciale.
 
