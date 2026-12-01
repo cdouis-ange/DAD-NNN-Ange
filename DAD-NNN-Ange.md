@@ -90,16 +90,34 @@ Dessiner avec le corps
 
 Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 
+**Mardi 1er Décembre**
+![Logo Markdown](image/installation.png)
+Aujourd'hui j'ai fait un croquis de l'installation que j'aimerai faire, il ne s'agit pas d'une idée fixe.
+J'ai aussi fait deux nouvelles brush.
+![Logo Markdown](image/stylo%20brush.png)
+![Logo Markdown](image/caligraphie%20brush.png)
+https://editor.p5js.org/cdouis/sketches/AG7BmOMfx
+https://editor.p5js.org/cdouis/sketches/ykG2dqOpm
+
 **Lundi 30 novembre**
 Le code original à besoin d'être revu petit à petit car il il ne lis pas toutes les étapes donc, en suivant ls instructions du site ML5 et en ragardant les videos de The coding train.
 https://youtu.be/R5UZsIwPbJA?si=oUo6vZkbkC7X10Ao
 https://youtu.be/vfNHdVbE-l4?si=7VBMVuROSMgfpglF
 
 J'ai pu refaire deux codes séparés : Un pour la détection du visage, l'autre pour la détection de la main. 
+![Logo Markdown](image/face.png)
+![Logo Markdown](image/hand.png)
+![Logo Markdown](video/face%20video.mp4)
+![Logo Markdown](video/hand%20video.mp4)
 https://editor.p5js.org/cdouis/sketches/oDeSJ9qFv
 https://editor.p5js.org/cdouis/sketches/2hTcXeMUX
 
 Puis j'ai fait plusieurs types de brush différentes pour choisir une qui pourrais correspondre le mieux au projet (permet de dessiner sur un mur avec un index)
+![Logo Markdown](image/pixel%20brush.png)
+![Logo Markdown](video/pixel%20brush.mp4)
+![Logo Markdown](image/yellow%20brush.png)
+![Logo Markdown](image/normal%20brush.png)
+![Logo Markdown](image/crayon%20brush.png)
 
 https://editor.p5js.org/cdouis/sketches/-dZm-FHSj
 https://editor.p5js.org/cdouis/sketches/15cC3bq-Y
@@ -130,7 +148,6 @@ Ensuite j'ai fait des recherches les stéréotypes des couleurs et de l'expressi
 
  Avec les conseils de Valérie, j'ai fait un premier code qui permet d'afficher une couleur en fond en fonction de nôtre expression faciale.
 https://editor.p5js.org/cdouis/sketches/YfhLEirrr
-![Logo Markdown](image/Ha%20et%20moi.jpg)
 ![Logo Markdown](image/visage.jpg)
 *Peut-être qu'ils devraient m'engager*
 
