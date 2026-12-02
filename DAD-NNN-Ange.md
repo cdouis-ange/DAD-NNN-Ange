@@ -102,6 +102,10 @@ Première idée d'installation
 
 Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 
+**Mercredi 2 Décembre**
+ML5 ne foncionne plus :'0
+Présetation du projet : Avoir des références plus connues et moins niche en plus de celles que j'ai.
+
 **Mardi 1er Décembre**
 ![Logo Markdown](image/installation.png)
 Aujourd'hui j'ai fait un croquis de l'installation que j'aimerai faire, il ne s'agit pas d'une idée fixe.
