@@ -36,22 +36,32 @@ Dessiner avec le corps
 #### Sujet du projet
 
 - **Titre du projet : D.W.B**
-- **Description du projet (environ 150 mots) : Un capteur de mouvement permet aux passant de dessiner avec leur corps **
+- **Description du projet (environ 150 mots) : Une caméra va capter l'émotion du visage d'une personne ce qui va la retraduire en couleur associée à celle-ci et permet aux passant de dessiner avec la couleur obtenue. La personne sera donc forcée d'exprimer une émotion si elle veut obtenir la couleur désirée.**
 
 #### Thématiques de recherche
 
-- **Thématiques que vous souhaitez explorer : donnée invisible, couleur involontaire**
-- **Pourquoi cette thématique vous intéresse-t-elle ? (environ 100 mots) :**
+- **Thématiques que vous souhaitez explorer : données invisibles, couleur, synesthésie, capture des émotions du visage, traduire un environnement physique en un environnement virtuel, se servir de son corps pour donner l'accent sur un projet virtuel, performance, questionner la stéréotipication des emotions donnés à la couleur **
+
+- **Pourquoi cette thématique vous intéresse-t-elle ? (environ 100 mots) : J'aimerai devenir Imagineering : artiste effet visuels (crééer des effects numériques, fluides, magie, particules), artiste 3D ( textures et anime les envionnements et personnages en image de synthèse) ou designer en projection mapping (Conçevoir des animations sur mesure sur des decors physiques) et j'aimerait y introduire de l'interraction avec le public. 
+
+Je suis aussi intérrésée par la remodélisation des couleur et aux stéréotypes qui sont associées à celles-ci, en prennant en compte leur histoire ou/et leur vision sociétale**
 
 #### Outils et techniques
 
-- **Outils que vous comptez utiliser (logiciels, langages de programmation, etc.) : Capteur thermique *indisponible*, P5js**
-- **Techniques spécifiques que vous souhaitez maîtriser ou expérimenter :**
+- **Outils que vous comptez utiliser (logiciels, langages de programmation, etc.) : Capteur thermique *indisponible*, P5js, ML5, javascript**
+- **Techniques spécifiques que vous souhaitez maîtriser ou expérimenter : Face tracking, Finger tracking, tracking de deux partie du corps différentes**
 
 #### Références artistiques
 
 - **Argumentaire expliquant la pertinence de votre projet (environ 150 mots) :**
-- **Références artistiques qui inspirent votre travail (livres, artistes, œuvres, etc.) : Raphael Loranzo-Hemmer, Matt DesLauriers, Adam Sébire, LeuWebb Project, BODY Heat, Christina Kubisch, Kyle McDonald, Extra Natural Miguel Chevalier**
+- **Références artistiques qui inspirent votre travail (livres, artistes, œuvres, etc.) : Raphael Loranzo-Hemmer, Matt DesLauriers, Adam Sébire, LeuWebb Project, BODY Heat, Christina Kubisch, Kyle McDonald, Extra Natural Miguel Chevalier (références pour la première idée)
+
+Mari Katayama 
+https://vimeo.com/416554307?share=copy&fl=cl&fe=ci
+
+Nobumichi Asai
+https://vimeo.com/149727840?share=copy&fl=cl&fe=ci
+https://vimeo.com/186075386?share=copy&fl=cl&fe=ci **
 
 
 
@@ -63,11 +73,13 @@ Dessiner avec le corps
 
 ### Accrochage de rendu
 
-// Décrivez ce que vous allez présenter et comment vous comptez le mettre en espace :
-
+// Décrivez ce que vous allez présenter et comment vous comptez le mettre en espace : 
+![Logo Markdown](image/installation.png)
+Première idée d'installation
+(Vidéo projecteur, ordinateur, ?)
 ### Contribution au logiciel
 
-// Décrivez votre participation à la conception de l'outil commun et votre réflexion sur le sens du logiciel :
+// Décrivez votre participation à la conception de l'outil commun et votre réflexion sur le sens du logiciel : 
 
 
 
@@ -77,14 +89,14 @@ Dessiner avec le corps
 
 - Établissez un planning des étapes clés de votre projet :
   - **Étape 1 : semaine 1/ recherches/ conception/ 1ers essaies ** 
-  - **Étape 2 : semaine 2/ amélioration du projet ** 
+  - **Étape 2 : semaine 2/ amélioration du projet/Finalistion d'une première version ** 
   - **Étape 3 :** date et description
 
 
 
 ## Commentaires et questions
 
-// Avez-vous des questions ou des préoccupations à propos du cours ou de vos projets ? :
+// Avez-vous des questions ou des préoccupations à propos du cours ou de vos projets ? : 
 
 ## Journal de bord
 
@@ -93,8 +105,10 @@ Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 **Mardi 1er Décembre**
 ![Logo Markdown](image/installation.png)
 Aujourd'hui j'ai fait un croquis de l'installation que j'aimerai faire, il ne s'agit pas d'une idée fixe.
+
 J'ai aussi fait deux nouvelles brush.
 ![Logo Markdown](image/stylo%20brush.png)
+
 ![Logo Markdown](image/caligraphie%20brush.png)
 https://editor.p5js.org/cdouis/sketches/AG7BmOMfx
 https://editor.p5js.org/cdouis/sketches/ykG2dqOpm
@@ -106,17 +120,19 @@ https://youtu.be/vfNHdVbE-l4?si=7VBMVuROSMgfpglF
 
 J'ai pu refaire deux codes séparés : Un pour la détection du visage, l'autre pour la détection de la main. 
 ![Logo Markdown](image/face.png)
+
 ![Logo Markdown](image/hand.png)
-![Logo Markdown](video/face%20video.mp4)
-![Logo Markdown](video/hand%20video.mp4)
+
 https://editor.p5js.org/cdouis/sketches/oDeSJ9qFv
 https://editor.p5js.org/cdouis/sketches/2hTcXeMUX
 
 Puis j'ai fait plusieurs types de brush différentes pour choisir une qui pourrais correspondre le mieux au projet (permet de dessiner sur un mur avec un index)
 ![Logo Markdown](image/pixel%20brush.png)
-![Logo Markdown](video/pixel%20brush.mp4)
+
 ![Logo Markdown](image/yellow%20brush.png)
+
 ![Logo Markdown](image/normal%20brush.png)
+
 ![Logo Markdown](image/crayon%20brush.png)
 
 https://editor.p5js.org/cdouis/sketches/-dZm-FHSj
