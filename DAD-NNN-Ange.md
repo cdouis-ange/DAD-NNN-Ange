@@ -40,7 +40,7 @@ Dessiner avec le corps
 
 #### Thématiques de recherche
 
-- **Thématiques que vous souhaitez explorer : données invisibles, couleur, synesthésie, capture des émotions du visage, traduire un environnement physique en un environnement virtuel, se servir de son corps pour donner l'accent sur un projet virtuel, performance, questionner la stéréotipication des emotions donnés à la couleur **
+- **Thématiques que vous souhaitez explorer : données invisibles, couleur, synesthésie, capture des émotions du visage, traduire un environnement physique en un environnement virtuel, se servir de son corps pour donner l'accent sur un projet virtuel, performance, questionner la stéréotipication des émotions donnés à la couleur **
 
 - **Pourquoi cette thématique vous intéresse-t-elle ? (environ 100 mots) : J'aimerai devenir Imagineering : artiste effet visuels (crééer des effects numériques, fluides, magie, particules), artiste 3D ( textures et anime les envionnements et personnages en image de synthèse) ou designer en projection mapping (Conçevoir des animations sur mesure sur des decors physiques) et j'aimerait y introduire de l'interraction avec le public. 
 
