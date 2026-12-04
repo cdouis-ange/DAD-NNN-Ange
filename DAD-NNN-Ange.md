@@ -102,6 +102,12 @@ Première idée d'installation
 
 Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 
+**Vendredi 4 Décembre**
+ML5 foncionne de nouveau.
+J'ai réussi à relier une de mes brush avec le hand tracking, ça ne foncionne pas parfaitement mais c'est un début.
+https://editor.p5js.org/cdouis/sketches/r4H6Vk0o4
+![Logo Markdown](image/test%20finger%201.jpg)
+
 **Mercredi 2 Décembre**
 ML5 ne foncionne plus :'0
 Présetation du projet : Avoir des références plus connues et moins niche en plus de celles que j'ai.
