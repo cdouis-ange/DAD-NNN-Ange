@@ -102,6 +102,13 @@ Première idée d'installation
 
 Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 
+**Lundi 7 décembre **
+https://editor.p5js.org/cdouis/sketches/qz4nBTY3Y
+
+![Logo Markdown](image/color%20test.png)
+![Logo Markdown](image/test%20color.png)
+![Logo Markdown](image/cat%20test%20dessin.png)
+![Logo Markdown](image/photo%20test.png)
 **Vendredi 4 Décembre**
 ML5 foncionne de nouveau.
 J'ai réussi à relier une de mes brush avec le hand tracking, ça ne foncionne pas parfaitement mais c'est un début.
