@@ -35,7 +35,7 @@ Dessiner avec le corps
 
 #### Sujet du projet
 
-- **Titre du projet : D.W.B**
+- **Titre du projet : No shame allowed**
 - **Description du projet (environ 150 mots) : Une caméra va capter l'émotion du visage d'une personne ce qui va la retraduire en couleur associée à celle-ci et permet aux passant de dessiner avec la couleur obtenue. La personne sera donc forcée d'exprimer une émotion si elle veut obtenir la couleur désirée.**
 
 #### Thématiques de recherche
@@ -102,8 +102,32 @@ Première idée d'installation
 
 Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 
+**Mardi 8 décembre**
+
+J'ai améliorée le code, avec de l'aide de l'ia (chatgpt et claud) pour pouvoir prendre des captures d'écrans toutes les 10 secondes, j'ai aussi ajoutée mes différentes brush qui changent en fonction des couleurs obtenues. 
+
+Code final : https://editor.p5js.org/cdouis/sketches/5BLIALO1R
+
+code version sans zoom : https://editor.p5js.org/cdouis/sketches/9ie_4umHt
+
+![Logo Markdown](image/dessin_emotionnel_0001%20(2)%20(2).png)
+
+![Logo Markdown](image/dessin_emotionnel_0001%20(3).png)
+
+![Logo Markdown](image/dessin_emotionnel_0004%20(1).png)
+
+![Logo Markdown](image/dessin_emotionnel_0013.png)
+
+![Logo Markdown](image/dessin_emotionnel_0043.png)
+
+![Logo Markdown](image/dessin_emotionnel_0007%20(2).png)
+
+![Logo Markdown](image/dessin_emotionnel_0023.png)
+
 **Lundi 7 décembre **
 https://editor.p5js.org/cdouis/sketches/qz4nBTY3Y
+
+J'ai réussi à assembler out les codes, on peut désormais dessiner avec la couleur associée à nôtre expression du visage.
 
 ![Logo Markdown](image/color%20test.png)
 ![Logo Markdown](image/test%20color.png)
