@@ -102,6 +102,26 @@ Première idée d'installation
 
 Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 
+**Mercredi 9 décembre**
+Vidéos et Photos prise pour alimenter la documentation, ajout de l'option vidéo.
+![Logo Markdown](image/dessin_emotionnel_0004%20(2).png)
+
+![Logo Markdown](image/dessin_emotionnel_0003%20(6).png)
+
+![Logo Markdown](image/dessin_emotionnel_0002%20(4).png)
+
+![Logo Markdown](image/dessin_emotionnel_0034.png)
+
+![Logo Markdown](image/dessin_emotionnel_0065.png)
+
+![Logo Markdown](image/dessin_emotionnel_0055.png)
+
+![Logo Markdown](video/dessin_emotionnel_video_0001%20(1).webm)
+
+![Logo Markdown](video/dessin_emotionnel_video_0001%20(2).webm)
+
+![Logo Markdown](video/dessin_emotionnel_video_0001%20(3).webm)
+
 **Mardi 8 décembre**
 
 J'ai améliorée le code, avec de l'aide de l'ia (chatgpt et claud) pour pouvoir prendre des captures d'écrans toutes les 10 secondes, j'ai aussi ajoutée mes différentes brush qui changent en fonction des couleurs obtenues. 
@@ -151,6 +171,14 @@ J'ai aussi fait deux nouvelles brush.
 ![Logo Markdown](image/stylo%20brush.png)
 
 ![Logo Markdown](image/caligraphie%20brush.png)
+
+![Logo Markdown](video/calligraphie.mp4)
+![Logo Markdown](video/bic%20brush.mp4)
+![Logo Markdown](video/crayon%20brush.mp4)
+![Logo Markdown](video/normal%20brush.mp4)
+![Logo Markdown](video/pixel%20brush.mp4)
+![Logo Markdown](video/yellow%20brush.mp4)
+
 https://editor.p5js.org/cdouis/sketches/AG7BmOMfx
 https://editor.p5js.org/cdouis/sketches/ykG2dqOpm
 
@@ -163,6 +191,9 @@ J'ai pu refaire deux codes séparés : Un pour la détection du visage, l'autre 
 ![Logo Markdown](image/face.png)
 
 ![Logo Markdown](image/hand.png)
+
+![Logo Markdown](video/face%20video.mp4)
+![Logo Markdown](video/hand%20video.mp4)
 
 https://editor.p5js.org/cdouis/sketches/oDeSJ9qFv
 https://editor.p5js.org/cdouis/sketches/2hTcXeMUX
