@@ -104,6 +104,10 @@ Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 
 **Mercredi 9 décembre**
 Vidéos et Photos prise pour alimenter la documentation, ajout de l'option vidéo.
+
+dernier code avec la possibilité de faire des vidéos : https://editor.p5js.org/cdouis/sketches/OvpYFfGdW
+
+
 ![Logo Markdown](image/dessin_emotionnel_0004%20(2).png)
 
 ![Logo Markdown](image/dessin_emotionnel_0003%20(6).png)
