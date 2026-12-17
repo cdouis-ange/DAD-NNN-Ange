@@ -119,7 +119,7 @@ Améliorations à apporter :
 ![Logo Markdown](image/dessin_emotionnel_0534.png)
 ![Logo Markdown](image/dessin_emotionnel_09934.jpg)
 ![Logo Markdown](image/dessin_emotionnel_0997.jpg)
-![Logo Markdown](image/dessin_emotionnel_099.jpg)
+
 
 **Mercredi 9 décembre**
 
